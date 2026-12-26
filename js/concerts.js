@@ -15,7 +15,7 @@
 
   const EVENTS = [
     { date: "2027-06-19", city: "Rubí", venue: "Festa 50 anys Jaume Castellà" },
-    { date: "2027-09-25", city: "Amposta", venue: "Festa 10è Aniversari Ateneu Cooperatiu" },
+    { date: "2027-09-25", city: "Terres de l'Ebre", venue: "Festa 10è Aniversari Ateneu Cooperatiu" },
   ];
 
   const MONTHS = [
