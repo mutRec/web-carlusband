@@ -27,10 +27,6 @@
   font-size: 13px;
 }
 
-.btn__speaker {
-  flex: none;
-}
-
 .btn--accent {
   background: var(--gold);
   color: var(--gold-ink);
