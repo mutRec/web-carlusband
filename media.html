@@ -11,6 +11,8 @@
   <meta name="theme-color" content="#131314" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
+  <script src="js/theme.js"></script>
+
   <!-- Tipografia -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -47,21 +49,39 @@
 
       <nav class="nav-links" aria-label="Navegació principal">
         <a class="nav-link text-xl" href="index.html#inici">Inici</a>
+        <button class="theme-toggle theme-toggle--desktop" type="button" data-theme-toggle aria-label="Activar el tema clar" title="Activar el tema clar">
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>
+          </svg>
+        </button>
         <a class="nav-link text-xl is-active" href="media.html" aria-current="page">Media</a>
         <a class="nav-link text-xl" href="index.html#concerts">Concerts</a>
         <a class="nav-link text-xl" href="index.html#contacte">Contacte</a>
       </nav>
 
-      <button
-        class="nav-toggle"
-        id="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="mobile-menu"
-        aria-label="Obrir menú de navegació"
-      >
-        <i id="nav-toggle-icon" class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
-      </button>
+      <div class="nav-actions">
+        <button class="theme-toggle theme-toggle--mobile" type="button" data-theme-toggle aria-label="Activar el tema clar" title="Activar el tema clar">
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>
+          </svg>
+        </button>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Obrir menú de navegació"
+        >
+          <i id="nav-toggle-icon" class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
 
     <!-- Menú mòbil -->

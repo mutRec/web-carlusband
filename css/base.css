@@ -32,6 +32,13 @@
   --gold-soft: #f6efcf;
   --gold-ink: #201a0c;
   --gold-glow: rgba(236, 221, 166, 0.45);
+  --wash-rgb: 255, 255, 255;
+  --header-bg: rgba(19, 19, 20, 0.93);
+  --scene-center: #1a1a1b;
+  --scene-edge: #101011;
+  --focus: #f2f1ee;
+  --gold-text: #ecdda6;
+  --shadow: rgba(0, 0, 0, 0.45);
 
   /* Tipografia */
   --font-display: "Bebas Neue", Impact, sans-serif;
@@ -44,6 +51,36 @@
   --radius: 16px;
   --radius-lg: 24px;
   --content: 1280px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --black: #f5f0e5;
+  --black-soft: #eee7d9;
+  --coal: #e7dfd0;
+  --panel: #fffaf0;
+  --panel-soft: #eae2d4;
+  --line: rgba(48, 39, 26, 0.16);
+  --line-strong: rgba(48, 39, 26, 0.32);
+  --text: #28231d;
+  --muted: #51483d;
+  --muted-2: #655b4e;
+  --accent: #342b20;
+  --accent-soft: #514330;
+  --accent-deep: #6b573c;
+  --accent-ink: #fffaf0;
+  --accent-glow: rgba(52, 43, 32, 0.16);
+  --gold: #745414;
+  --gold-soft: #62430b;
+  --gold-ink: #fffaf0;
+  --gold-glow: rgba(116, 84, 20, 0.15);
+  --gold-text: #745414;
+  --wash-rgb: 48, 39, 26;
+  --header-bg: rgba(245, 240, 229, 0.95);
+  --scene-center: #faf5ea;
+  --scene-edge: #e8dfd0;
+  --focus: #745414;
+  --shadow: rgba(48, 39, 26, 0.17);
 }
 
 *,
@@ -146,7 +183,7 @@ select {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--focus);
   outline-offset: 3px;
   border-radius: 2px;
 }

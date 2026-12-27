@@ -19,7 +19,7 @@
 
 .site-header.is-scrolled,
 .site-header.is-menu-open {
-  background: rgba(19, 19, 20, 0.93);
+  background: var(--header-bg);
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
   border-bottom-color: var(--line);
@@ -29,7 +29,7 @@
 /* Sense filtre quan el menú mòbil és obert: el filtre crearia un
    containing block i trencaria el posicionament fixed del menú. */
 .site-header.is-menu-open {
-  background: #131314;
+  background: var(--black);
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
@@ -155,9 +155,42 @@
 }
 
 .nav-actions {
-  display: flex;
+  display: none;
   align-items: center;
   gap: 0.75rem;
+}
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--text);
+  background: rgba(var(--wash-rgb), 0.04);
+  transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.theme-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.theme-icon--moon,
+.theme-toggle--mobile,
+:root[data-theme="light"] .theme-icon--sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon--moon {
+  display: block;
 }
 
 .nav-toggle {
@@ -192,7 +225,7 @@
   display: flex;
   flex-direction: column;
   padding: clamp(1.25rem, 5vw, 2.5rem) clamp(1.25rem, 5vw, 3.5rem) 2rem;
-  background: #131314; /* fons mat, sense degradat */
+  background: var(--black); /* fons mat, sense degradat */
   overflow-y: auto;
   opacity: 0;
   visibility: hidden;
@@ -221,7 +254,7 @@
   font-family: var(--font-display);
   font-size: clamp(2rem, 8vw, 2.75rem);
   letter-spacing: 0.04em;
-  color: rgba(255, 255, 255, 0.85);
+  color: var(--text);
   transition: color 0.25s ease, text-shadow 0.25s ease;
 }
 
@@ -319,9 +352,9 @@
 .section::before {
   background: radial-gradient(
     130% 100% at 50% 42%,
-    #1a1a1b 0%,
-    #131314 58%,
-    #0f0f10 100%
+    var(--scene-center) 0%,
+    var(--black) 58%,
+    var(--scene-edge) 100%
   );
 }
 
@@ -329,12 +362,12 @@
 .section::after {
   background-image: repeating-linear-gradient(
       45deg,
-      rgba(255, 255, 255, 0.08) 0 1px,
+      rgba(var(--wash-rgb), 0.08) 0 1px,
       transparent 1px 6px
     ),
     repeating-linear-gradient(
       -45deg,
-      rgba(255, 255, 255, 0.055) 0 1px,
+      rgba(var(--wash-rgb), 0.055) 0 1px,
       transparent 1px 6px
     );
   -webkit-mask-image: radial-gradient(
@@ -349,36 +382,36 @@
 .section--hero::before {
   background: radial-gradient(
     120% 95% at 62% 40%,
-    #1a1a1b 0%,
-    #131314 55%,
-    #101011 100%
+    var(--scene-center) 0%,
+    var(--black) 55%,
+    var(--scene-edge) 100%
   );
 }
 
 .section--about::before {
   background: radial-gradient(
     135% 100% at 35% 45%,
-    #1b1b1c 0%,
-    #131314 60%,
-    #0f0f10 100%
+    var(--scene-center) 0%,
+    var(--black) 60%,
+    var(--scene-edge) 100%
   );
 }
 
 .section--media::before {
   background: radial-gradient(
     130% 105% at 65% 60%,
-    #1a1a1b 0%,
-    #131314 58%,
-    #101011 100%
+    var(--scene-center) 0%,
+    var(--black) 58%,
+    var(--scene-edge) 100%
   );
 }
 
 .section--concerts::before {
   background: radial-gradient(
     125% 100% at 35% 30%,
-    #1b1b1c 0%,
-    #131314 55%,
-    #0f0f10 100%
+    var(--scene-center) 0%,
+    var(--black) 55%,
+    var(--scene-edge) 100%
   );
 }
 
@@ -392,9 +425,9 @@
 .section--contact::before {
   background: radial-gradient(
     130% 100% at 50% 60%,
-    #1b1b1c 0%,
-    #131314 58%,
-    #0f0f10 100%
+    var(--scene-center) 0%,
+    var(--black) 58%,
+    var(--scene-edge) 100%
   );
 }
 
@@ -410,9 +443,9 @@
   scroll-margin-top: calc(var(--nav-h) + 1rem);
   background: radial-gradient(
     130% 100% at 50% 60%,
-    #1b1b1c 0%,
-    #131314 58%,
-    #0f0f10 100%
+    var(--scene-center) 0%,
+    var(--black) 58%,
+    var(--scene-edge) 100%
   );
 }
 
@@ -425,12 +458,12 @@
   pointer-events: none;
   background-image: repeating-linear-gradient(
       45deg,
-      rgba(255, 255, 255, 0.08) 0 1px,
+      rgba(var(--wash-rgb), 0.08) 0 1px,
       transparent 1px 6px
     ),
     repeating-linear-gradient(
       -45deg,
-      rgba(255, 255, 255, 0.055) 0 1px,
+      rgba(var(--wash-rgb), 0.055) 0 1px,
       transparent 1px 6px
     );
   -webkit-mask-image: radial-gradient(
@@ -526,9 +559,9 @@
   pointer-events: none;
   background: radial-gradient(
     130% 90% at 70% 10%,
-    #1a1a1b 0%,
-    #131314 55%,
-    #101011 100%
+    var(--scene-center) 0%,
+    var(--black) 55%,
+    var(--scene-edge) 100%
   );
 }
 
@@ -592,6 +625,20 @@
 
   .nav-toggle {
     display: inline-flex;
+  }
+
+  .nav-actions,
+  .theme-toggle--mobile {
+    display: inline-flex;
+  }
+
+  .theme-toggle--mobile {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .theme-toggle--desktop {
+    display: none;
   }
 }
 
