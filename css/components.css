@@ -1999,7 +1999,6 @@
   background: rgba(var(--wash-rgb), 0.045);
 }
 
-:root[data-theme="light"] .hero-photo,
 :root[data-theme="light"] .modal__panel {
   box-shadow: 0 24px 60px var(--shadow);
 }
@@ -2009,20 +2008,16 @@
 }
 
 :root[data-theme="light"] .hero-photo {
+  border: 2px solid #ded2bd;
+  padding: 0;
+  border-radius: 22px;
+  background: transparent;
+  box-shadow: none;
+  animation: none;
   -webkit-mask: none;
   mask: none;
-  aspect-ratio: auto;
-  padding: 5px;
-  border: 1px solid var(--line-strong);
-  border-radius: 14px;
-  background: var(--panel);
-  box-shadow: 0 12px 28px var(--shadow);
-  animation: none;
 }
 
 :root[data-theme="light"] .hero-photo img {
-  height: auto;
-  object-fit: contain;
-  border-radius: 9px;
-  filter: none;
+  filter: sepia(0.3) saturate(0.85) brightness(1.03);
 }
