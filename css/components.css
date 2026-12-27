@@ -1983,16 +1983,34 @@
 /* Sobre fons clar, el títol conserva el traç de la tipografia amb tinta fosca. */
 :root[data-theme="light"] .hero-title > span,
 :root[data-theme="light"] .hero-title.is-lighting .hero-letter {
-  color: var(--text);
+  color: #241e17;
   text-shadow: none;
   animation: none;
 }
 
 :root[data-theme="light"] .hero-title .hero-title__gold,
 :root[data-theme="light"] .hero-title.is-lighting .hero-title__gold .hero-letter {
-  color: var(--gold);
+  color: #69430f;
   text-shadow: none;
   animation: none;
+}
+
+:root[data-theme="light"] .hero-title.is-lighting .hero-letter {
+  color: #62594e;
+}
+
+:root[data-theme="light"] .hero-title.is-lighting .hero-title__gold .hero-letter {
+  color: #826c4c;
+}
+
+:root[data-theme="light"] .hero-title.is-lighting .hero-letter.is-lit {
+  color: #17120d;
+  text-shadow: 0 0 7px rgba(91, 64, 34, 0.28);
+}
+
+:root[data-theme="light"] .hero-title.is-lighting .hero-title__gold .hero-letter.is-lit {
+  color: #603900;
+  text-shadow: 0 0 9px rgba(145, 92, 24, 0.36);
 }
 
 :root[data-theme="light"] .media-row__head {
