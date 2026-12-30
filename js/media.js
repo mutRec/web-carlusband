@@ -112,6 +112,9 @@
   /* ---------- Visor de fotografies ---------- */
 
   const lightbox = document.getElementById("lightbox");
+  const lightboxStage = lightbox
+    ? lightbox.querySelector(".lightbox__stage")
+    : null;
   const lightboxImage = document.getElementById("lightbox-image");
   const lightboxCaption = document.getElementById("lightbox-caption");
   const lightboxCount = document.getElementById("lightbox-count");
@@ -122,18 +125,56 @@
   );
 
   let photoIndex = 0;
+  let currentFullSrc = "";
+  const preloadedFull = new Set();
+
+  /* Només es prefertxa la següent foto mentre el visor és obert */
+  function preloadNextFull() {
+    if (!lightbox || lightbox.hidden || photoCards.length < 2) return;
+
+    const next = photoCards[(photoIndex + 1) % photoCards.length];
+    const src = next.dataset.full;
+    if (!src || preloadedFull.has(src)) return;
+
+    preloadedFull.add(src);
+    const preload = new Image();
+    preload.src = src;
+  }
+
+  function clearLightboxLoading() {
+    if (lightboxStage) lightboxStage.classList.remove("is-loading");
+    preloadNextFull();
+  }
 
   function updateLightbox() {
     const card = photoCards[photoIndex];
     if (!card) return;
 
     const thumbnail = card.querySelector("img");
+    const src = card.dataset.full || (thumbnail ? thumbnail.src : "");
 
-    lightboxImage.src = card.dataset.full || (thumbnail ? thumbnail.src : "");
+    currentFullSrc = src;
+    if (lightboxStage) lightboxStage.classList.add("is-loading");
+    lightboxImage.src = src;
     lightboxImage.alt = thumbnail ? thumbnail.alt : "";
     lightboxCaption.textContent = card.dataset.caption || "";
     lightboxCount.textContent =
       photoIndex + 1 + " / " + photoCards.length;
+
+    if (lightboxImage.complete && lightboxImage.naturalWidth) {
+      clearLightboxLoading();
+    }
+  }
+
+  if (lightboxImage) {
+    lightboxImage.addEventListener("load", function () {
+      if (lightboxImage.getAttribute("src") === currentFullSrc) {
+        clearLightboxLoading();
+      }
+    });
+    lightboxImage.addEventListener("error", function () {
+      if (lightboxStage) lightboxStage.classList.remove("is-loading");
+    });
   }
 
   function openLightbox(index) {
@@ -154,7 +195,9 @@
     if (!lightbox || lightbox.hidden) return;
 
     lightbox.hidden = true;
+    if (lightboxStage) lightboxStage.classList.remove("is-loading");
     lightboxImage.removeAttribute("src");
+    currentFullSrc = "";
     lockScroll(false);
     restoreFocus();
   }

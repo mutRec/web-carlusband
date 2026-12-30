@@ -151,13 +151,26 @@
           <div class="media-row__head">
             <span class="media-row__index">01</span>
             <h2>Àudios</h2>
-            <p>mp3</p>
+            <p>mp3 / mp4</p>
           </div>
 
           <div class="media-row__body">
             <div class="media-grid media-grid--audio">
-              <p class="media-empty">Pendents de pujar els àudios…</p>
-              <!-- En activar les targetes d'àudio, elimina aquest <p class="media-empty">. -->
+              <article class="audio-card">
+                <div class="audio-card__head">
+                  <span class="audio-card__num" aria-hidden="true">A1</span>
+                  <div>
+                    <h3>Enjoy Yourself</h3>
+                    <p>Assaig</p>
+                  </div>
+                </div>
+                <audio
+                  controls
+                  preload="none"
+                  aria-label="Escoltar l'assaig Enjoy Yourself"
+                  src="assets/audio/assaig_enjoy_yourself.mp4"
+                ></audio>
+              </article>
              <!--
               <article class="audio-card">
                 <div class="audio-card__head">
@@ -230,9 +243,10 @@
                 aria-label="Reproduir el vídeo Concert Ulldecona — Fira Àgora 2026"
               >
                 <img
-                  src="assets/img/portada-video-ulldecona.png"
+                  src="assets/img/thumbs/portada-video-ulldecona.webp"
                   alt=""
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="video-card__play" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>
@@ -252,9 +266,10 @@
                 aria-label="Reproduir el vídeo Concert Ulldecona — Fira Àgora 2026"
               >
                 <img
-                  src="assets/img/portada-video-ulldecona.png"
+                  src="assets/img/thumbs/portada-video-ulldecona.webp"
                   alt=""
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="video-card__play" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>
@@ -274,9 +289,10 @@
                 aria-label="Reproduir el vídeo Concert Ulldecona — Fira Àgora 2026"
               >
                 <img
-                  src="assets/img/portada-video-ulldecona.png"
+                  src="assets/img/thumbs/portada-video-ulldecona.webp"
                   alt=""
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="video-card__play" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>
@@ -296,9 +312,10 @@
                 aria-label="Reproduir el vídeo Concert Ulldecona — Fira Àgora 2026"
               >
                 <img
-                  src="assets/img/portada-video-ulldecona.png"
+                  src="assets/img/thumbs/portada-video-ulldecona.webp"
                   alt=""
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="video-card__play" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>
@@ -326,14 +343,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/esmorzar-cases-alcanar-agora2026.jpg"
+                data-full="assets/img/large/esmorzar-cases-alcanar-agora2026.jpg"
                 data-caption="Esmorzar, Les Cases d'Alcanar, - Fira Àgora 2026"
                 aria-label="Ampliar la foto: Esmorzar, Les Cases d'Alcanar, - Fira Àgora 2026"
               >
                 <img
-                  src="assets/img/esmorzar-cases-alcanar-agora2026.jpg"
+                  src="assets/img/thumbs/esmorzar-cases-alcanar-agora2026.webp"
                   alt="Esmorzar, Les Cases d'Alcanar, - Fira Àgora 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -344,14 +362,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-1.jpg"
+                data-full="assets/img/large/ulldecona-2026-1.jpg"
                 data-caption="Concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-1.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-1.webp"
                   alt="La banda tocant desde l'escenari"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -362,14 +381,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-2.jpg"
+                data-full="assets/img/large/ulldecona-2026-2.jpg"
                 data-caption="Concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-2.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-2.webp"
                   alt="Cantant amb micròfon en un concert amb fum i llums"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -380,14 +400,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-3.jpg"
+                data-full="assets/img/large/ulldecona-2026-3.jpg"
                 data-caption="Preparatius abans del concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Preparatius abans del concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-3.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-3.webp"
                   alt="Preparatius abans del concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -398,14 +419,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-4.jpg"
+                data-full="assets/img/large/ulldecona-2026-4.jpg"
                 data-caption="Concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-4.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-4.webp"
                   alt="Concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -416,14 +438,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-5.jpg"
+                data-full="assets/img/large/ulldecona-2026-5.jpg"
                 data-caption="Jordi concert Fira Àgora, Ulldecona 2026"
                 aria-label="Jordi concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-5.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-5.webp"
                   alt="Jordi concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -434,14 +457,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-6.jpg"
+                data-full="assets/img/large/ulldecona-2026-6.jpg"
                 data-caption="Jaume concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Jaume concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-6.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-6.webp"
                   alt="Jaume concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -452,14 +476,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-7.jpg"
+                data-full="assets/img/large/ulldecona-2026-7.jpg"
                 data-caption="Jaume concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Jaume concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-7.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-7.webp"
                   alt="Jaume concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -470,14 +495,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-8.jpg"
+                data-full="assets/img/large/ulldecona-2026-8.jpg"
                 data-caption="Pere concert Fira Àgora, Ulldecona 2026"
                 aria-label="Pere concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-8.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-8.webp"
                   alt="Pere concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -488,14 +514,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-9.jpg"
+                data-full="assets/img/large/ulldecona-2026-9.jpg"
                 data-caption="Albert concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Albert concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-9.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-9.webp"
                   alt="Albert concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -506,14 +533,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-10.jpg"
+                data-full="assets/img/large/ulldecona-2026-10.jpg"
                 data-caption="Jaume concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Jaume concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-10.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-10.webp"
                   alt="Jaume concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -524,14 +552,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-11.jpg"
+                data-full="assets/img/large/ulldecona-2026-11.jpg"
                 data-caption="Pere concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Pere concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-11.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-11.webp"
                   alt="Pere concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -542,14 +571,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-12.jpg"
+                data-full="assets/img/large/ulldecona-2026-12.jpg"
                 data-caption="Jordi concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Jordi concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-12.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-12.webp"
                   alt="Jordi concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -560,14 +590,15 @@
               <button
                 class="photo-card"
                 type="button"
-                data-full="assets/img/ulldecona-2026-13.jpg"
+                data-full="assets/img/large/ulldecona-2026-13.jpg"
                 data-caption="Albert concert Fira Àgora, Ulldecona 2026"
                 aria-label="Ampliar la foto: Albert concert Fira Àgora, Ulldecona 2026"
               >
                 <img
-                  src="assets/img/ulldecona-2026-13.jpg"
+                  src="assets/img/thumbs/ulldecona-2026-13.webp"
                   alt="Albert concert Fira Àgora, Ulldecona 2026"
                   loading="lazy"
+                  decoding="async"
                 />
                 <span class="photo-card__zoom" aria-hidden="true">
                   <i class="fa-solid fa-expand"></i>
@@ -626,6 +657,7 @@
             src="assets/img/abella-05.webp"
             alt="Icona rodona de la banda Carlus Band"
             loading="lazy"
+            decoding="async"
           />
         </p>
       </div>
